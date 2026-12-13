@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Tests and content checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Validate content JSON and schemas
+        run: npm run validate:content
+      - name: Unit tests (logic, SQLite storage, offline content)
+        run: npm test
+      - name: Build web bundle
+        run: npm run build
+      - name: Report failure
+        if: failure()
+        run: echo "### Tests or content checks failed. Open the failed step above for details." >> "$GITHUB_STEP_SUMMARY"
+
+  android:
+    name: Android debug APK
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - run: npm ci --ignore-scripts
+      - name: Build web app
+        run: npm run build
+      - name: Create and sync the Android project
+        run: |
+          npx cap add android
+          npx cap sync android
+      - name: Apply Shotkormo Android settings
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+        run: npm run android:prepare
+      - name: Build debug APK
+        working-directory: android
+        run: ./gradlew assembleDebug --no-daemon --stacktrace
+      - name: Name the APK
+        id: apk
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          NAME="shotkormo-${VERSION}-build${{ github.run_number }}-debug.apk"
+          cp android/app/build/outputs/apk/debug/app-debug.apk "$NAME"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "### APK ready: \`$NAME\` (see Artifacts below)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shotkormo-debug-apk
+          path: ${{ steps.apk.outputs.name }}
+          retention-days: 30
+      - name: Report failure
+        if: failure()
+        run: echo "### Android build failed. Open the failed step above for the Gradle error." >> "$GITHUB_STEP_SUMMARY"

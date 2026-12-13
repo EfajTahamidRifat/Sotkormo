@@ -11,3 +11,5 @@ android/capacitor-cordova-android-plugins/
 *.keystore
 *.jks
 .DS_Store
+android/
+!android-res/shotkormo-debug.p12

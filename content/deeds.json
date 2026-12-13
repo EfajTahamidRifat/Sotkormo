@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": 1,
+  "categories": [
+    { "id": "kindness", "name": { "en": "Kindness", "bn": "সদাচরণ" } },
+    { "id": "family", "name": { "en": "Family", "bn": "পরিবার" } },
+    { "id": "community", "name": { "en": "Community", "bn": "সমাজ" } },
+    { "id": "worship", "name": { "en": "Worship & learning", "bn": "ইবাদত ও শেখা" } },
+    { "id": "self", "name": { "en": "Self-discipline", "bn": "আত্মশুদ্ধি" } }
+  ],
+  "deeds": [
+    { "id": "smile", "category": "kindness", "name": { "en": "Smiled at someone", "bn": "কারও সঙ্গে হাসিমুখে কথা বলেছি" }, "refs": ["tirmidhi-1956", "muslim-2626"] },
+    { "id": "kind-word", "category": "kindness", "name": { "en": "Said a kind word", "bn": "একটি সুন্দর কথা বলেছি" }, "refs": ["bukhari-2989"] },
+    { "id": "salam", "category": "kindness", "name": { "en": "Greeted someone with salam", "bn": "কাউকে সালাম দিয়েছি" }, "refs": ["muslim-54"] },
+    { "id": "help-someone", "category": "kindness", "name": { "en": "Helped someone", "bn": "কাউকে সাহায্য করেছি" }, "refs": ["bukhari-6021"] },
+    { "id": "charity", "category": "community", "name": { "en": "Gave charity (sadaqah)", "bn": "সদকা দিয়েছি" }, "refs": ["muslim-2588"] },
+    { "id": "remove-harm", "category": "community", "name": { "en": "Removed something harmful from the path", "bn": "রাস্তা থেকে কষ্টদায়ক জিনিস সরিয়েছি" }, "refs": ["bukhari-2989"] },
+    { "id": "feed-someone", "category": "community", "name": { "en": "Fed someone or shared food", "bn": "কাউকে খাইয়েছি বা খাবার ভাগ করেছি" }, "refs": [] },
+    { "id": "visit-sick", "category": "community", "name": { "en": "Visited or called someone who is sick", "bn": "অসুস্থ কাউকে দেখতে গিয়েছি বা ফোন করেছি" }, "refs": [] },
+    { "id": "parents", "category": "family", "name": { "en": "Did something good for my parents", "bn": "বাবা-মায়ের জন্য ভালো কিছু করেছি" }, "refs": ["q-17-23"] },
+    { "id": "help-at-home", "category": "family", "name": { "en": "Helped with work at home", "bn": "ঘরের কাজে সাহায্য করেছি" }, "refs": [] },
+    { "id": "family-ties", "category": "family", "name": { "en": "Contacted a relative", "bn": "আত্মীয়ের খোঁজ নিয়েছি" }, "refs": [] },
+    { "id": "read-quran", "category": "worship", "name": { "en": "Read the Quran", "bn": "কুরআন তিলাওয়াত করেছি" }, "refs": [] },
+    { "id": "learn-teach-quran", "category": "worship", "name": { "en": "Learned or taught some Quran", "bn": "কুরআন শিখেছি বা শিখিয়েছি" }, "refs": ["bukhari-5027"] },
+    { "id": "guide-to-good", "category": "worship", "name": { "en": "Shared beneficial knowledge", "bn": "উপকারী জ্ঞান অন্যকে জানিয়েছি" }, "refs": ["muslim-1893"] },
+    { "id": "dua-for-others", "category": "worship", "name": { "en": "Made dua for someone", "bn": "অন্যের জন্য দোয়া করেছি" }, "refs": [] },
+    { "id": "good-speech", "category": "self", "name": { "en": "Avoided bad speech, said only good", "bn": "খারাপ কথা এড়িয়ে শুধু ভালো কথা বলেছি" }, "refs": ["bukhari-6018"] },
+    { "id": "forgave", "category": "self", "name": { "en": "Forgave someone", "bn": "কাউকে ক্ষমা করেছি" }, "refs": [] },
+    { "id": "kept-promise", "category": "self", "name": { "en": "Kept a promise", "bn": "প্রতিশ্রুতি রক্ষা করেছি" }, "refs": [] }
+  ]
+}

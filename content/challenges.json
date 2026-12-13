@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "version": 1,
+  "dailyCount": 3,
+  "weeklyCount": 2,
+  "challenges": [
+    { "id": "d-two-light-words-33", "type": "daily", "title": { "en": "Say the two light words 33 times", "bn": "দুটি হালকা বাক্য ৩৩ বার বলুন" }, "goal": { "kind": "dhikr", "dhikrId": "two-light-words", "target": 33 }, "refs": ["bukhari-6406"] },
+    { "id": "d-subhanallahi-100", "type": "daily", "title": { "en": "SubhanAllahi wa bihamdihi 100 times", "bn": "সুবহানাল্লাহি ওয়া বিহামদিহি ১০০ বার" }, "goal": { "kind": "dhikr", "dhikrId": "subhanallahi-wa-bihamdihi", "target": 100 }, "refs": ["bukhari-6405"] },
+    { "id": "d-istighfar-100", "type": "daily", "title": { "en": "Seek forgiveness 100 times", "bn": "১০০ বার ইস্তিগফার করুন" }, "goal": { "kind": "dhikr", "dhikrId": "astaghfirullah", "target": 100 }, "refs": ["muslim-2702"] },
+    { "id": "d-salawat-33", "type": "daily", "title": { "en": "Send salawat 33 times", "bn": "৩৩ বার দরুদ পাঠ করুন" }, "goal": { "kind": "dhikr", "dhikrId": "salawat", "target": 33 }, "refs": ["muslim-408"] },
+    { "id": "d-la-hawla-33", "type": "daily", "title": { "en": "La hawla wa la quwwata illa billah 33 times", "bn": "লা হাওলা ওয়া লা কুওয়াতা ইল্লা বিল্লাহ ৩৩ বার" }, "goal": { "kind": "dhikr", "dhikrId": "la-hawla", "target": 33 }, "refs": ["bukhari-6384"] },
+    { "id": "d-smile-3", "type": "daily", "title": { "en": "Smile at 3 people", "bn": "৩ জনের সঙ্গে হাসিমুখে কথা বলুন" }, "goal": { "kind": "deed", "deedId": "smile", "target": 3 }, "refs": ["tirmidhi-1956"] },
+    { "id": "d-salam-3", "type": "daily", "title": { "en": "Greet 3 people with salam", "bn": "৩ জনকে সালাম দিন" }, "goal": { "kind": "deed", "deedId": "salam", "target": 3 }, "refs": ["muslim-54"] },
+    { "id": "d-kind-word", "type": "daily", "title": { "en": "Say a kind word to someone", "bn": "কাউকে একটি সুন্দর কথা বলুন" }, "goal": { "kind": "deed", "deedId": "kind-word", "target": 1 }, "refs": ["bukhari-2989"] },
+    { "id": "d-parents", "type": "daily", "title": { "en": "Do something good for your parents", "bn": "বাবা-মায়ের জন্য ভালো কিছু করুন" }, "goal": { "kind": "deed", "deedId": "parents", "target": 1 }, "refs": ["q-17-23"] },
+    { "id": "d-three-deeds", "type": "daily", "title": { "en": "Do any 3 good deeds today", "bn": "আজ যেকোনো ৩টি ভালো কাজ করুন" }, "goal": { "kind": "deeds_total", "target": 3 }, "refs": ["muslim-2626"] },
+    { "id": "d-quran-page", "type": "daily", "title": { "en": "Read at least one page of the Quran", "bn": "অন্তত এক পৃষ্ঠা কুরআন পড়ুন" }, "goal": { "kind": "manual" }, "refs": [] },
+    { "id": "w-deeds-15", "type": "weekly", "title": { "en": "Log 15 good deeds this week", "bn": "এই সপ্তাহে ১৫টি ভালো কাজ করুন" }, "goal": { "kind": "deeds_total", "target": 15 }, "refs": ["bukhari-6464"] },
+    { "id": "w-charity-2", "type": "weekly", "title": { "en": "Give charity twice this week", "bn": "এই সপ্তাহে দুবার সদকা দিন" }, "goal": { "kind": "deed", "deedId": "charity", "target": 2 }, "refs": ["muslim-2588"] },
+    { "id": "w-salawat-300", "type": "weekly", "title": { "en": "Send salawat 300 times this week", "bn": "এই সপ্তাহে ৩০০ বার দরুদ পাঠ করুন" }, "goal": { "kind": "dhikr", "dhikrId": "salawat", "target": 300 }, "refs": ["muslim-408"] },
+    { "id": "w-share-knowledge", "type": "weekly", "title": { "en": "Share something beneficial you learned", "bn": "শেখা কোনো উপকারী বিষয় অন্যকে জানান" }, "goal": { "kind": "deed", "deedId": "guide-to-good", "target": 1 }, "refs": ["muslim-1893"] },
+    { "id": "w-visit-sick", "type": "weekly", "title": { "en": "Visit or call someone who is sick", "bn": "অসুস্থ কাউকে দেখতে যান বা ফোন করুন" }, "goal": { "kind": "deed", "deedId": "visit-sick", "target": 1 }, "refs": [] },
+    { "id": "w-family-ties", "type": "weekly", "title": { "en": "Contact 2 relatives this week", "bn": "এই সপ্তাহে ২ জন আত্মীয়ের খোঁজ নিন" }, "goal": { "kind": "deed", "deedId": "family-ties", "target": 2 }, "refs": [] },
+    { "id": "c-2026-12-salawat", "type": "community", "start": "2026-12-14", "end": "2026-12-31", "title": { "en": "December salawat drive", "bn": "ডিসেম্বর দরুদ অভিযান" }, "description": { "en": "Send 1,000 salawat by the end of December. Everyone sees the same challenge; your progress stays on your phone.", "bn": "ডিসেম্বরের শেষে ১,০০০ বার দরুদ পাঠ করুন। সবাই একই চ্যালেঞ্জ দেখে; আপনার অগ্রগতি শুধু আপনার ফোনেই থাকে।" }, "goal": { "kind": "dhikr", "dhikrId": "salawat", "target": 1000 }, "refs": ["muslim-408"] },
+    { "id": "c-2027-01-kindness", "type": "community", "start": "2027-01-01", "end": "2027-01-31", "title": { "en": "A month of kindness", "bn": "সদাচরণের এক মাস" }, "description": { "en": "Log 60 good deeds in January. Small and regular is best.", "bn": "জানুয়ারিতে ৬০টি ভালো কাজ করুন। অল্প হলেও নিয়মিত করাই উত্তম।" }, "goal": { "kind": "deeds_total", "target": 60 }, "refs": ["bukhari-6464"] }
+  ]
+}

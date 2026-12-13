@@ -2,9 +2,9 @@
   "appId": "xyz.thecodebros.shotkormo",
   "appName": "Shotkormo",
   "webDir": "www",
-  "android": { "allowMixedContent": false },
+  "android": { "allowMixedContent": false, "backgroundColor": "#0F6B4F" },
   "plugins": {
     "CapacitorSQLite": { "androidIsEncryption": false },
-    "LocalNotifications": { "smallIcon": "ic_stat_shotkormo", "iconColor": "#0F6B4F" }
+    "SystemBars": { "insetsHandling": "css" }
   }
 }

@@ -6,12 +6,12 @@
   "author": "Dewan Efaj Tahamid <https://efajtahamid.monster> · The Code Bros <https://thecodebros.xyz>",
   "license": "UNLICENSED",
   "type": "module",
+  "engines": { "node": ">=22.5" },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "dev": "node scripts/build.mjs --serve",
-    "test": "node --test tests/",
+    "test": "node --test --no-warnings=ExperimentalWarning \"tests/*.test.mjs\"",
     "validate:content": "node scripts/validate-content.mjs",
-    "manifest": "node scripts/manifest.mjs",
+    "android:prepare": "node scripts/android-prepare.mjs",
     "sync": "npm run build && npx cap sync android"
   },
   "dependencies": {
@@ -21,19 +21,10 @@
     "@capacitor/core": "8.7.1",
     "@capacitor/filesystem": "8.1.6",
     "@capacitor/haptics": "8.0.2",
-    "@capacitor/local-notifications": "8.3.1",
-    "@capacitor/share": "8.0.3",
-    "@fontsource/amiri": "5.3.1",
-    "@fontsource/hind-siliguri": "5.3.1",
-    "@fontsource/inter": "5.3.2",
-    "chart.js": "4.6.3",
-    "lucide": "1.91.0",
-    "qrcode": "1.5.4",
-    "sql.js": "1.17.0"
+    "@capacitor/share": "8.0.3"
   },
   "devDependencies": {
     "@capacitor/cli": "8.7.1",
-    "esbuild": "0.28.2",
-    "playwright": "*"
+    "esbuild": "0.28.2"
   }
 }

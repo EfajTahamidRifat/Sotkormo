@@ -1,0 +1,28 @@
+{
+  "$id": "deeds",
+  "type": "object",
+  "required": ["schema", "version", "categories", "deeds"],
+  "properties": {
+    "schema": { "type": "integer", "minimum": 1 },
+    "version": { "type": "integer", "minimum": 1 },
+    "categories": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["id", "name"], "additionalProperties": false,
+        "properties": { "id": { "$ref": "common#/definitions/id" }, "name": { "$ref": "common#/definitions/text" } }
+      }
+    },
+    "deeds": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["id", "category", "name", "refs"], "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common#/definitions/id" },
+          "category": { "$ref": "common#/definitions/id" },
+          "name": { "$ref": "common#/definitions/text" },
+          "refs": { "$ref": "common#/definitions/refs" }
+        }
+      }
+    }
+  }
+}

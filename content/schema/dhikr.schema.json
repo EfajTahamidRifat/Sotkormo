@@ -1,0 +1,25 @@
+{
+  "$id": "dhikr",
+  "type": "object",
+  "required": ["schema", "version", "dhikr"],
+  "properties": {
+    "schema": { "type": "integer", "minimum": 1 },
+    "version": { "type": "integer", "minimum": 1 },
+    "dhikr": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "arabic", "transliteration", "meaning", "defaultTarget", "refs"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common#/definitions/id" },
+          "arabic": { "type": "string", "minLength": 1 },
+          "transliteration": { "type": "string", "minLength": 1 },
+          "meaning": { "$ref": "common#/definitions/text" },
+          "defaultTarget": { "type": "integer", "minimum": 1, "maximum": 10000 },
+          "refs": { "$ref": "common#/definitions/refs" }
+        }
+      }
+    }
+  }
+}

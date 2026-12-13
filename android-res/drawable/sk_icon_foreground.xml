@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Crescent with a small star inside a soft eight-point frame. 108dp adaptive icon canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#C9A227" android:strokeWidth="2.5"
+        android:pathData="M54,26 L62,34 L74,34 L74,46 L82,54 L74,62 L74,74 L62,74 L54,82 L46,74 L34,74 L34,62 L26,54 L34,46 L34,34 L46,34 Z"/>
+    <path android:fillColor="#F5E7B8"
+        android:pathData="M58,38 A17,17 0 1,0 58,70 A13,13 0 1,1 58,38 Z"/>
+    <path android:fillColor="#F5E7B8"
+        android:pathData="M64,48 L65.8,52.2 L70.4,52.6 L66.9,55.6 L68,60 L64,57.6 L60,60 L61.1,55.6 L57.6,52.6 L62.2,52.2 Z"/>
+</vector>

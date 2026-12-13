@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "version": 1,
+  "files": ["references.json", "dhikr.json", "deeds.json", "challenges.json"]
+}

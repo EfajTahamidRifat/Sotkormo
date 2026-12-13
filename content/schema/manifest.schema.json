@@ -1,0 +1,11 @@
+{
+  "$id": "manifest",
+  "type": "object",
+  "required": ["schema", "version", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "type": "integer", "minimum": 1 },
+    "version": { "type": "integer", "minimum": 1 },
+    "files": { "type": "array", "minItems": 1, "items": { "enum": ["references.json", "dhikr.json", "deeds.json", "challenges.json"] } }
+  }
+}

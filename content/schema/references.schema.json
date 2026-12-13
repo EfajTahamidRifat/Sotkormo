@@ -29,6 +29,7 @@
           "reminder": { "type": "boolean" },
           "source": { "$ref": "common#/definitions/text" },
           "arabic": { "type": "string", "minLength": 1 },
+          "pronunciation": { "$ref": "common#/definitions/text" },
           "text": { "$ref": "common#/definitions/text" }
         }
       }

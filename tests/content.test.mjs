@@ -16,6 +16,21 @@ test('every Quran reference has Arabic text and a surah in range', () => {
   }
 });
 
+test('Arabic text comes with Bengali and English pronunciation', () => {
+  const b = loadBundled();
+  const bnScript = /[\u0980-\u09FF]/;
+  for (const d of b.dhikr.dhikr) {
+    assert.ok(bnScript.test(d.transliteration.bn), d.id);
+    assert.ok(/^[A-Za-z]/.test(d.transliteration.en), d.id);
+  }
+  for (const r of b.references.references.filter((x) => x.arabic)) {
+    assert.ok(r.pronunciation && bnScript.test(r.pronunciation.bn), r.id);
+  }
+  const broken = clone(b);
+  delete broken.references.references.find((x) => x.arabic).pronunciation;
+  assert.ok(validateContent(broken).some((e) => e.includes('pronunciation')));
+});
+
 test('validation catches broken cross references', () => {
   const b = clone(loadBundled());
   b.dhikr.dhikr[0].refs = ['does-not-exist'];

@@ -13,6 +13,7 @@ export function refButton(ctx, refIds) {
 export function refCard(ctx, r) {
   return h('figure', { class: 'ref' },
     r.arabic ? h('p', { class: 'arabic', lang: 'ar', dir: 'rtl' }, r.arabic) : null,
+    r.pronunciation ? h('p', { class: 'translit' }, r.pronunciation[ctx.lang]) : null,
     h('blockquote', {}, r.text[ctx.lang]),
     h('figcaption', {}, r.source[ctx.lang]));
 }

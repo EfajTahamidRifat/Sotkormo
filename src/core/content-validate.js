@@ -50,6 +50,7 @@ export function validateContent(bundle) {
     if (r.kind === 'quran' && !r.quran) errors.push(`references.${r.id}: quran reference needs "quran"`);
     if (r.kind === 'hadith' && !r.hadith) errors.push(`references.${r.id}: hadith reference needs "hadith"`);
     if (r.kind === 'quran' && !r.arabic) errors.push(`references.${r.id}: quran reference needs the Arabic text`);
+    if (r.arabic && !r.pronunciation) errors.push(`references.${r.id}: Arabic text needs a pronunciation`);
   }
   for (const d of bundle.dhikr.dhikr) checkRefs(d.refs, `dhikr.${d.id}`);
   for (const d of bundle.deeds.deeds) {

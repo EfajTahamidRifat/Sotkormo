@@ -50,7 +50,7 @@ export async function dhikrView(ctx) {
   function target() { return current.defaultTarget; }
   function render() {
     arabic.textContent = current.arabic;
-    translit.textContent = current.transliteration;
+    translit.textContent = current.transliteration[ctx.lang];
     meaning.textContent = current.meaning[ctx.lang];
     refSlot.replaceChildren(refButton(ctx, current.refs) || '');
     countEl.textContent = ctx.n(session);
@@ -87,7 +87,7 @@ export async function dhikrView(ctx) {
     const s = sheet(ctx.t('dhikr.choose'), h('div', { class: 'list' }, list.map((d) =>
       h('button', { class: `list-item ${d.id === current.id ? 'active' : ''}`, onclick: () => { s.remove(); select(d); } },
         h('span', { class: 'arabic', lang: 'ar', dir: 'rtl' }, d.arabic),
-        h('span', {}, d.transliteration),
+        h('span', {}, d.transliteration[ctx.lang]),
         h('small', { class: 'muted' }, d.meaning[ctx.lang])))), ctx.t('common.close'));
   }
 
